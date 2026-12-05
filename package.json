@@ -1,0 +1,13 @@
+{
+  "name": "swish",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Swish - private social sharing platform for campus communities (MERN)",
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "server": "npm --prefix server run dev",
+    "client": "npm --prefix client run dev",
+    "seed": "npm --prefix server run seed",
+    "build": "npm --prefix client run build"
+  }
+}
